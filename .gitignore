@@ -1,0 +1,41 @@
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+# Java compiled files
+*.class
+**/bin/
+**/out/
+
+# Temporary files
+.mysql-mcp-stage/
+*.java~
+
+# Playwright generated files
+**/test-results/
+**/playwright-report/
+**/blob-report/
+**/playwright/.cache/
+playwright-practice/homepage.png
+
+# Dependencies
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+

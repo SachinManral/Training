@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <button id="welcome">Welcome</button>
+    <button id="background">Change background</button>
+    <p><label for="liveName">Live name:</label> <input id="liveName" type="text"></p>
+    <p id="nameOutput"></p>
+    <p>
+        <input id="firstNumber" type="number" aria-label="First number">
+        +
+        <input id="secondNumber" type="number" aria-label="Second number">
+        <button id="add">Add</button>
+    </p>
+    <p id="sumOutput"></p>
+    <form id="nameForm">
+        <label for="formName">Name:</label>
+        <input id="formName" type="text">
+        <button type="submit">Submit</button>
+    </form>
+    <p id="formError"></p>
+
+    <script>
+        document.getElementById("welcome").addEventListener("click", () => alert("Welcome Students!"));
+        document.getElementById("background").addEventListener("click", () => {
+            document.body.style.backgroundColor = "lightgreen";
+        });
+
+        const liveName = document.getElementById("liveName");
+        liveName.addEventListener("input", () => {
+            document.getElementById("nameOutput").textContent = liveName.value;
+        });
+
+        document.getElementById("add").addEventListener("click", () => {
+            const first = Number(document.getElementById("firstNumber").value);
+            const second = Number(document.getElementById("secondNumber").value);
+            document.getElementById("sumOutput").textContent = first + second;
+        });
+
+        document.getElementById("nameForm").addEventListener("submit", (event) => {
+            event.preventDefault();
+            const name = document.getElementById("formName").value.trim();
+            document.getElementById("formError").textContent = name ? "" : "Name is required.";
+        });
+    </script>
+</body>
+</html>

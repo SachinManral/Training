@@ -1,0 +1,18 @@
+{
+  "name": "smart-calculator",
+  "version": "1.0.0",
+  "description": "Smart Calculator — Functions, Expressions & Hoisting learning laboratory",
+  "private": true,
+  "scripts": {
+    "step1": "node experiments/step-01-function-declarations.js",
+    "step2a": "node experiments/step-02-function-expressions/experiment-a-before-initialization.js",
+    "step2b": "node experiments/step-02-function-expressions/experiment-b-after-initialization.js",
+    "step3-init": "node experiments/step-03-var-let-const/initial-declarations.js",
+    "step3-redeclare": "node experiments/step-03-var-let-const/redeclaration.js",
+    "step3-reassign": "node experiments/step-03-var-let-const/reassignment.js",
+    "step4a": "node experiments/step-04-hoisting-tdz/experiment-a-var.js",
+    "step4b": "node experiments/step-04-hoisting-tdz/experiment-b-let.js",
+    "step4c": "node experiments/step-04-hoisting-tdz/experiment-c-const.js",
+    "calculator": "node calculator/smart-calculator.js"
+  }
+}

@@ -1,0 +1,9 @@
+Learning Java file handling is useful.
+This text file contains a few simple sentences.
+
+Java can read a file line by line.
+The program will print every line in this file.
+
+File handling helps programs store and use information.
+Reading a file is a common task in many Java applications.
+Practice makes Java programming easier to understand.
