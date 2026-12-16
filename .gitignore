@@ -1,31 +1,94 @@
-# Node.js dependencies
+# Dependencies
 node_modules/
 **/node_modules/
-
-# Playwright output
-**/test-results/
-**/playwright-report/
-**/blob-report/
-**/playwright/.cache/
-**/playwright/.auth/
-playwright-practice/homepage.png
-
-# Java build output
-*.class
-**/bin/
-**/out/
-
-# Temporary files and logs
-.mysql-mcp-stage/
-*.java~
-*.log
+vendor/
 
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+**/secrets/
 
-# Editor and operating-system files
-.DS_Store
-Thumbs.db
+# Java build output
+*.class
+*.jar
+*.war
+*.ear
+target/
+**/target/
+build/
+**/build/
+out/
+**/out/
+bin/
+**/bin/
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# JavaScript / Node.js build output
+dist/
+**/dist/
+.next/
+**/.next/
+.nuxt/
+**/.nuxt/
+coverage/
+**/coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Playwright output and local state
+**/test-results/
+**/playwright-report/
+**/blob-report/
+**/playwright/.cache/
+**/playwright/.auth/
+**/playwright/.screenshots/
+playwright-practice/homepage.png
+
+# Python caches and virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# Logs, temporary files, and backups
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.mysql-mcp-stage/
+
+# IDE and editor settings
+.idea/
 .vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Local databases and generated data
+*.sqlite
+*.sqlite3
+*.db
