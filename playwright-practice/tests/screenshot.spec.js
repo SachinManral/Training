@@ -1,17 +1,13 @@
+const { test, expect } = require('@playwright/test');
 
-const { test } = require('@playwright/test');
+test('Capture a full-page screenshot', async ({ page }) => {
+  await page.goto('https://example.com');
 
-test('Capture screenshot', async ({ page }) => {
+  await page.screenshot({
+    path: 'homepage.png',
+    fullPage: true,
+  });
 
-    // Step 1: Open website
-    await page.goto('https://example.com');
-
-    // Step 2: Capture screenshot
-    await page.screenshot({
-        path: 'homepage.png',
-        fullPage: true
-    });
-
-    console.log('Screenshot saved successfully');
-
+  await expect(page).toHaveTitle('Example Domain');
+  console.log('Screenshot saved successfully');
 });
