@@ -19,10 +19,10 @@ test("overview renderer outputs the operational layout without a browser depende
   const root = makeRoot();
   const app = new RelayApp(root, service);
   app.render();
-  assert.match(root.innerHTML, /SERVICE OPERATIONS \/ CONTROL ROOM/);
+  assert.match(root.innerHTML, /SUPPORT OPERATIONS/);
   assert.match(root.innerHTML, /Ticket queue/);
   assert.match(root.innerHTML, /Needs attention/);
-  assert.match(root.innerHTML, /Pending requests/);
+  assert.match(root.innerHTML, /Pending Tickets/);
   assert.match(root.innerHTML, /RLY-0001/);
   assert.match(root.innerHTML, /data-filter="assignee"/);
 });
