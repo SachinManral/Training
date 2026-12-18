@@ -1,0 +1,19 @@
+{
+  "name": "relay-service-desk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A frontend-only IT service desk with priority-based SLA tracking and activity history.",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
